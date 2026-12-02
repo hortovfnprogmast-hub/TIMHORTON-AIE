@@ -35,12 +35,16 @@
         .app-content { overflow-y: auto; height: 100vh; padding-bottom: 120px; -webkit-overflow-scrolling: touch; background-color: #F8FAFC; }
         html.is-logged-in #app-screen { display: block !important; }
         
-        /* === CORRECCIÓN DEL MENÚ ACTIVO === */
-        .sidebar-link.activa { background-color: #FEF2F2 !important; color: #DC2626 !important; font-weight: 700 !important; border-left: 4px solid #DC2626 !important; border-radius: 0 8px 8px 0 !important; }
-        .sidebar-link.activa i, .sidebar-link.activa svg { color: #DC2626 !important; }
-        
-        .sidebar-section { padding: 10px 0; border-bottom: 1px solid #f1f5f9; margin-bottom: 5px; }
-        .sidebar-section-title { font-size: 11px; font-weight: 700; text-transform: uppercase; color: #94a3b8; letter-spacing: 0.5px; margin: 10px 20px; }
+        /* === MENÚ LATERAL — estilo unificado (igual a inicio.fyttsa.html) === */
+        .sidebar { width: 260px !important; background: #ffffff !important; border-right: 1px solid #e2e8f0 !important; }
+        .sidebar-nav { padding: 15px 10px !important; }
+        .sidebar-link { display: flex !important; align-items: center !important; gap: 12px !important; padding: 10px 15px !important; color: #1e293b !important; text-decoration: none !important; font-size: 14px !important; font-weight: 500 !important; border-radius: 10px !important; margin-bottom: 2px !important; transition: all 0.2s !important; }
+        .sidebar-link:hover { background-color: #f8fafc !important; }
+        .sidebar-link.activa { background-color: #e8e8e8 !important; color: #000000 !important; font-weight: 700 !important; border-left: 4px solid #000000 !important; border-radius: 8px !important; }
+        .sidebar-link.activa i, .sidebar-link.activa svg, .sidebar-link.activa svg path, .sidebar-link.activa svg line, .sidebar-link.activa svg polyline, .sidebar-link.activa svg rect, .sidebar-link.activa svg circle { color: #000000 !important; stroke: #000000 !important; }
+        .sidebar-section { padding: 10px 0 !important; padding-bottom: 10px !important; border-bottom: 1px solid #e2e8f0 !important; margin-bottom: 15px !important; }
+        .sidebar-section:last-child { border-bottom: none !important; }
+        .sidebar-section-title { font-size: 11px !important; font-weight: 800 !important; text-transform: uppercase !important; color: #64748b !important; letter-spacing: 0.5px !important; margin: 10px 15px !important; }
 
         .facturacion-wrap { max-width: 100%; margin: 0 auto; padding: 24px; }
 
